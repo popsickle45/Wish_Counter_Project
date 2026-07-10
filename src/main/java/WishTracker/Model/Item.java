@@ -3,7 +3,7 @@ package WishTracker.Model;
 public class Item {
     private String name ;
     private int rarity;
-    private String type;
+    private String BannerType;
     private String category;
 
    /* Item(){
@@ -16,10 +16,10 @@ public class Item {
  /*
  this takes user input for the item they pulled
   */
-    Item(String name , int rarity , String type , String category){
+    public Item(String name , int rarity , String BannerType , String category){
         this.name = name;
         this.rarity = rarity;
-        this.type = type;
+        this.BannerType = BannerType;
         this.category = category;
     }
     public String getName(){
@@ -28,8 +28,8 @@ public class Item {
     public int getRarity(){
         return rarity;
     }
-    public String getType(){
-        return type;
+    public String getBannerType(){
+        return BannerType;
     }
     public String getCategory(){
         return category;
@@ -42,7 +42,7 @@ public class Item {
         this.rarity = rarity;
     }
     public void SetType(String type){
-        this.type = type;
+        this.BannerType = BannerType;
     }
     public void SetCategory(String category){
         this.category = category;

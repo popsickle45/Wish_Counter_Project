@@ -23,6 +23,9 @@ public class Wish {
     public int Wishcnt(){
         return WishCnt;
     }
+    public LocalDate getDate() {
+        return Date;
+    }
 
     public void setBannerType(String BannerType) {
         this.BannerType = BannerType;

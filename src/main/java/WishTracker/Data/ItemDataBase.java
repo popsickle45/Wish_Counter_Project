@@ -15,7 +15,31 @@ public class ItemDataBase {
     - findByName(String name) -> searches list, returns matching Item (or null if not found)
       */
     static {
-        AllList.add(new Item("Arlechino" , 5 , "Limited " , "Character"));
+        AllList.add(new Item("Arlecchino" , 5 , "Limited " , "Character"));
+        AllList.add(new Item("Albedo", 5 , "Limited" , "Character"));
+        AllList.add(new Item("Alhaitham" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Aloy" , 5 , "Collab" , "Character"));
+        AllList.add(new Item("Arataki Itto" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Baizu" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Chasca" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Chiori" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Citlali" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Chlorinde" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Columbina" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Cyno" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Dehya" , 5 , "Standard" , "Character"));
+        AllList.add(new Item("Diluc" , 5 , "Standard" , "Character"));
+        AllList.add(new Item("Durin" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Emilie" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Escoffier" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Eula" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Ganyu" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Hu Tao" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Ineffa" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Jean" , 5 , "Limited" , "Character"));
+        AllList.add(new Item("Kaedehara Kazuha" , 5 , "Limited" , "Character"));
+
+
 
     }
 
