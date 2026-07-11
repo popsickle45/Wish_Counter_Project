@@ -17,6 +17,14 @@ import java.time.LocalDate;
 public class MainView extends Application{
     private ListView<String> historylist = new ListView<>();
     private int pullNumber;
+    private Label totalWishesLabel = new Label();
+    private Label totalPrimogemsLabel = new Label();
+    private Label estimatedCostLabel = new Label();
+    private Label characterPityLabel = new Label();
+    private Label weaponPityLabel = new Label();
+    private Label standardPityLabel = new Label();
+    private Label beginnerPityLabel = new Label();
+    private Label chronicledPityLabel = new Label();
 
     @Override
     // this is JavaFX's official entry point,
@@ -57,6 +65,7 @@ public class MainView extends Application{
             WishLog.AddWish(newWish);
 
             refreshHistoryList();
+            refreshStats();
 
             PullNumberField.clear();//clears the field after submission
 
@@ -70,15 +79,18 @@ public class MainView extends Application{
         HBox formRow = new HBox(10, bannerBox, itemBox, PullNumberField, DatePicker, logButton);
         formRow.setPadding(new Insets(10));
 
-        VBox root = new VBox(10 , formRow , historylist);
+        VBox StatsBox = new VBox(5 ,totalWishesLabel, totalPrimogemsLabel , estimatedCostLabel,
+                characterPityLabel , weaponPityLabel , standardPityLabel , beginnerPityLabel ,
+                chronicledPityLabel);
+
+        VBox root = new VBox(10 , formRow , StatsBox ,historylist);
         root.setPadding(new Insets(10));
 
         Scene scene = new Scene(root , 700 ,900);
         stage.setScene(scene);
         stage.setTitle("Genshin Wish Tracker");
         stage.show();
-
-
+        refreshStats();
 
     }
     private void refreshHistoryList(){
@@ -88,6 +100,17 @@ public class MainView extends Application{
                     wish.getItem().getName() + " ( " + wish.getItem().getRarity() + " *) ";
             historylist.getItems().add(line);
         }
+    }
+
+    private void refreshStats(){
+        totalWishesLabel.setText("Total Wishes : "+  WishLog.getTotalWishes());
+        totalPrimogemsLabel.setText("Total Primogems Spent : "+ WishLog.getTotalPrimos());
+        estimatedCostLabel.setText(String.format("Estimated Cost : $ %.2f ", WishLog.getEstimateCost() ));
+        characterPityLabel.setText("Character Pity: " + WishLog.getPityConuter("character-Limited"));
+        weaponPityLabel.setText("Weapon Pity: "+ WishLog.getPityConuter("Weapon"));
+        standardPityLabel.setText("Standard Pity : " + WishLog.getPityConuter("Standard"));
+        beginnerPityLabel.setText("Beginner Banner Pity : " + WishLog.getPityConuter("Beginner"));
+        chronicledPityLabel.setText("Chronicled Pity : "+ WishLog.getPityConuter("Chronicled"));
     }
 
 

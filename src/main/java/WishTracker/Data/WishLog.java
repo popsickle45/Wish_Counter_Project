@@ -39,7 +39,7 @@ public class WishLog {
         return getTotalWishes()*160;
     }
     public static double getEstimateCost(){
-        double primo = getTotalPrimos();
+        int primo = getTotalPrimos();
         return primo/1.62;
 
     }
