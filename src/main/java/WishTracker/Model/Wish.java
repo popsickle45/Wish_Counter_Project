@@ -7,7 +7,7 @@ public class Wish {
     private int WishCnt; // how many wish they took
     private LocalDate Date; //which fate they pulled
 
-    Wish(Item item , String BannerType , int Wishcnt , LocalDate Date){
+   public Wish(Item item , String BannerType , int Wishcnt , LocalDate Date){
         this.item = item;
         this.BannerType = BannerType;
         this.WishCnt = Wishcnt;
